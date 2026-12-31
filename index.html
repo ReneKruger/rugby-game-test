@@ -7,14 +7,16 @@
       content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
     />
     <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="icon" href="./icon-192.png" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Ruck & Run" />
     <meta name="theme-color" content="#1a4a28" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <title>RUCK &amp; RUN</title>
-    <style>html,body{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;overscroll-behavior:none;background:#1a4a28;width:100%;height:100%;margin:0;padding:0;overflow:hidden}canvas{touch-action:none;width:100%;height:100%;display:block}#splash{z-index:4;color:#fff;letter-spacing:.04em;pointer-events:none;background:#123820;flex-direction:column;justify-content:center;align-items:center;gap:14px;font:900 28px Arial Black,Impact,sans-serif;display:flex;position:absolute;inset:0}#splash img{border-radius:22px;width:96px;height:96px}#safe-probe{visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);position:fixed}.career-fields{left:calc(24px + env(safe-area-inset-left));right:calc(24px + env(safe-area-inset-right));top:calc(68px + env(safe-area-inset-top));z-index:2;flex-direction:column;gap:8px;display:none;position:absolute}.career-fields.on{display:flex}.career-fields input{color:#fff;touch-action:manipulation;-webkit-user-select:text;user-select:text;background:#08100ed1;border:1px solid #ffffff73;border-radius:10px;height:40px;padding:0 12px;font:700 16px system-ui,sans-serif}</style>
-    <script type="module" crossorigin src="./assets/index-3ARBU2qa.js"></script>
+    <style>html,body{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;overscroll-behavior:none;background:#1a4a28;width:100%;height:100%;margin:0;padding:0;overflow:hidden}canvas{touch-action:none;width:100%;height:100%;display:block}#splash{z-index:4;color:#fff;letter-spacing:.04em;pointer-events:none;background:#123820;flex-direction:column;justify-content:center;align-items:center;gap:14px;font:900 28px Arial Black,Impact,sans-serif;display:flex;position:absolute;inset:0}#splash img{border-radius:22px;width:96px;height:96px}#safe-probe{visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);position:fixed}.career-fields{left:calc(24px + env(safe-area-inset-left));right:calc(24px + env(safe-area-inset-right));top:calc(68px + env(safe-area-inset-top));z-index:2;flex-direction:column;gap:8px;display:none;position:absolute}.career-fields.on{display:flex}.career-count{color:#ffffffb8;text-align:right;margin:-4px 2px 0;font:600 11px system-ui,sans-serif}.career-fields input::placeholder{color:#ffffff8c}.career-fields input{color:#fff;touch-action:manipulation;-webkit-user-select:text;user-select:text;background:#08100ed1;border:1px solid #ffffff73;border-radius:10px;height:40px;padding:0 12px;font:700 16px system-ui,sans-serif}</style>
+    <script type="module" crossorigin src="./assets/index-aRv6lpYI.js"></script>
   </head>
   <body>
     <div id="safe-probe"></div>
@@ -24,9 +26,12 @@
     </div>
     <canvas id="c"></canvas>
     <div class="career-fields" id="career-fields">
-      <input id="club-name" maxlength="18" placeholder="Club name" />
-      <input id="club-short" maxlength="3" placeholder="ABC" />
-      <input id="club-ground" maxlength="18" placeholder="Home ground" />
+      <input id="club-name" maxlength="18" placeholder="Club name, or Harbour" />
+      <div class="career-count" id="club-name-count">0 / 18</div>
+      <input id="club-short" maxlength="3" placeholder="ABC, or HAR" />
+      <div class="career-count" id="club-short-count">0 / 3</div>
+      <input id="club-ground" maxlength="18" placeholder="Home ground, or Mill Field" />
+      <div class="career-count" id="club-ground-count">0 / 18</div>
     </div>
   </body>
 </html>
