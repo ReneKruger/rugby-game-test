@@ -1,11 +1,11 @@
 {
-  "name": "Ruck & Run",
-  "short_name": "Ruck & Run",
+  "name": "Rugby Arcade",
+  "short_name": "Rugby Arcade",
   "start_url": "./",
   "display": "fullscreen",
   "orientation": "portrait",
-  "background_color": "#1a4a28",
-  "theme_color": "#1a4a28",
+  "background_color": "#050814",
+  "theme_color": "#050814",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
